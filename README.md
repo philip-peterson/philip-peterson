@@ -6,14 +6,7 @@ and in terms of code, I've been involved in:
 * [Random HOA websites](https://thetrailsairpark.com), and currently working on...
 * [HYPER, the web-based Terminal](https://github.com/quine-global/hyper).
 
-There have also been quite a few open-source libraries I released along the way, listed below. But first I also wanted to mention that I am a musician and have performed a bit in the past:
-
-* [Olas (2023)](https://www.youtube.com/watch?v=2so3gzGj5Qs) - I played the violin in collaboration with Sami Freeman (piano)
-* [Zigeunerwisen (2010)](https://www.youtube.com/watch?v=1FtKS6Ha5tI&list=RD1FtKS6Ha5tI&start_radio=1) - Also on violin (I had a lot more hair back then)
-* [My soundcloud](https://soundcloud.com/philip-c-peterson) where I post Alaska ambience and other musical ramblings
-* And lastly [Philip Music World](https://www.youtube.com/@philipmusicworld) where I post shorts and videos of me learning piano after a life of playing violin
-
-A few software projects I either created or was a part of that might be interesting are as follows. You can also see my portfolio etc. on my personal website at [philippeterson.com](https://philippeterson.com); plus if you like, I'm always happy to chat on [LinkedIn](https://www.linkedin.com/in/philip-peterson-12b61953/) or [email](https://philippeterson.com/contact). Above all else, I am looking to solve the user experience by fixing bugs or reimagining flows, to FIGHT FOR THE USER (as [Tron](https://www.youtube.com/watch?v=DkTb7Pe2MtY) put it).
+There have also been quite a few open-source libraries I released along the way, listed below.
 
 * Go:
   * [fp-go-net](http://github.com/philip-peterson/fp-go-net) - Monadic goodness for enterprise networking Go apps.
@@ -55,10 +48,10 @@ A few software projects I either created or was a part of that might be interest
   * [C++ water simulation](https://github.com/philip-peterson/UE4_WaterSim) for Unreal Engine 4 that I made while at UF.
   * [C++ raytracer](https://github.com/philip-peterson/raytracer) I made for graphics class
   * [clojure-reagent-starter-kit](https://github.com/philip-peterson/clojure-reagent-starter-kit)
-  * [An IRC bot I wrote in Coffeescript](https://github.com/starryexpanse/MagBot) (why did I write it in Coffeescript?)
-  * [WikiChecker](https://github.com/philip-peterson/WikiChecker) - another thing I wrote in Coffeescript for some unhinged reason
+  * [An IRC bot I wrote in Coffeescript](https://github.com/starryexpanse/MagBot)
+  * [WikiChecker](https://github.com/philip-peterson/WikiChecker) - another tool I wrote in Coffeescript for learning purposes
   * [US states and territories structured data](https://github.com/philip-peterson/us-states-territories/blob/main/index.json)
   * [deno-react-hello-world](https://github.com/philip-peterson/deno-react-hello-world) - Want to learn Deno?
   * [FLIBS](https://github.com/philip-peterson/flibs), the Fortran library I maintain sometimes. I used to make [Fortran tutorials](https://www.youtube.com/watch?v=4CWobFcPe2M&list=PLDOiVunkOLsHhbqc-1JI3wHBGIK18-U0G) by the way
 
-Thanks for reading to the end. I bet you're a cool person. I'd love it if you [reached out](https://philippeterson.com/contact). :)
+Thanks for reading to the end. Feel free to [reach out](https://philippeterson.com/contact) if you'd like to chat. :)
