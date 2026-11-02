@@ -1,12 +1,11 @@
-Hi! I am a software worker with 10 years of experience. I've moved all around the west coast of the United States (including Alaska)
-and in terms of code, I've been involved in:
+Hello, Philip here 👋 I am a researcher of electrical engineering at the University of Alaska Fairbanks and devote quite a bit of my free time to open source visions. In the past I have also created:
 
 * [Video games](https://starryexpanse.com)
-* [Y Combinator startups](https://amplitude.com) (and [also](https://www.commure.com))
-* [Random HOA websites](https://thetrailsairpark.com), and currently working on...
-* [HYPER, the web-based Terminal](https://github.com/quine-global/hyper).
+* [Y Combinator startups](https://amplitude.com) (one or [two](https://www.commure.com))
+* [Branding websites for clients](https://thetrailsairpark.com), for a bit of moolah, and currently working on...
+* [HYPER, the web-based Terminal](https://github.com/quine-global/hyper), an exercise in packaging desktop apps across all major platforms.
 
-There have also been quite a few open-source libraries I released along the way, listed below.
+There have also been a number of open-source libraries I released along the way, listed below.
 
 * Go:
   * [fp-go-net](http://github.com/philip-peterson/fp-go-net) - Monadic goodness for enterprise networking Go apps.
@@ -33,7 +32,7 @@ There have also been quite a few open-source libraries I released along the way,
     * [Quine Blogs](https://blog.quineglobal.com) ([source](https://github.com/philip-peterson/quineglobal-blog)) which are sometimes written for executives and sometimes for staff FP software engineers.
 
 * Spring (which I'm hoping to learn some day):
-  * [spring-scala-example](http://github.com/philip-peterson/spring-scala-example) - It's in Scala because Scala people are better than Java people. I said what I said
+  * [spring-scala-example](http://github.com/philip-peterson/spring-scala-example) - I don't care what they say; Scala is the future
 
 * Python:
   * [Algorithms etc.](https://github.com/philip-peterson/algorithms-etcetera)
@@ -54,4 +53,4 @@ There have also been quite a few open-source libraries I released along the way,
   * [deno-react-hello-world](https://github.com/philip-peterson/deno-react-hello-world) - Want to learn Deno?
   * [FLIBS](https://github.com/philip-peterson/flibs), the Fortran library I maintain sometimes. I used to make [Fortran tutorials](https://www.youtube.com/watch?v=4CWobFcPe2M&list=PLDOiVunkOLsHhbqc-1JI3wHBGIK18-U0G) by the way
 
-Thanks for reading to the end. Feel free to [reach out](https://philippeterson.com/contact) if you'd like to chat. :)
+If you'd like to chat, I'm usually open to new connections. Feel free to [Reach Out](https://philippeterson.com/contact).
